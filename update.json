@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "2.4",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v2.4.apk",
-  "size": 1528433,
-  "sha256": "f0016190d2598fd2f667e7347f04a0a11e5e6431a7f9a0375ef2b18d54281433",
-  "changelog": "1. 顶部标题与版本号改为底部对齐\n2. 其他改进"
+  "versionCode": 7,
+  "versionName": "2.5",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v2.5.apk",
+  "size": 1530261,
+  "sha256": "dbffeb4af29142608d5b3a4d2b2418855dac03657d731c7406a73a0aa167d7a0",
+  "changelog": "1. 点击顶部“云电台”可手动检查更新\n2. 已是最新提示暂无新版本，有新版本弹出更新面板\n3. 其他改进"
 }
