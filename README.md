@@ -6,17 +6,17 @@
 - 应用内更新检查地址（raw 静态文件，不经过 GitHub API，也不依赖 release-assets 域名）：
   `https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/update.json`
 - APK 下载地址示例：
-  `https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.1.apk`
+  `https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.4.apk`
 - 同时保留 GitHub Releases（tag `vX.Y`）作为版本归档；但部分移动网络无法访问 `release-assets.githubusercontent.com`，应用内更新以仓库 main 分支的 raw 文件为准。
 
 ## update.json 示例
 
 ```json
 {
-  "versionCode": 13,
-  "versionName": "3.1",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.1.apk",
-  "size": 1532437,
+  "versionCode": 16,
+  "versionName": "3.4",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.4.apk",
+  "size": 1534009,
   "sha256": "<64 位小写十六进制 SHA-256>",
   "changelog": "1. 新增应用内检查更新与安装\n2. 其他改进"
 }
@@ -24,4 +24,4 @@
 
 ## 签名说明
 
-- 当前分发的 `OpenRadio-v3.1.apk` 为 release 签名（`CN=OpenRadio`，开启 R8 混淆与资源压缩），与早期 debug 签名包不兼容，已安装 debug 版的设备需先卸载再安装。
+- 当前分发的 `OpenRadio-v3.4.apk` 为 release 签名（`CN=OpenRadio`，开启 R8 混淆与资源压缩），与早期 debug 签名包不兼容，已安装 debug 版的设备需先卸载再安装。

@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "3.1",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.1.apk",
-  "size": 1532437,
-  "sha256": "dfbe619bfdec8429733052610f04a21895b49cad385b81166d01874ceb0ef649",
-  "changelog": "1. 新增 4 个官方故事/文艺广播电台：北京文艺广播、江苏故事广播、河北经济广播、河北文艺广播\n2. 其他改进"
+  "versionCode": 16,
+  "versionName": "3.4",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.4.apk",
+  "size": 1534009,
+  "sha256": "f7eb222a1d7bebd2f39eb03106cbb7f8d494e588adde7b45678b913ea1deea36",
+  "changelog": "1. 电台列表面板最大高度为屏幕 4/5，超出可滑动\n2. 列表下滑先滚回顶部，再次完整下滑时面板跟随手指，按速度/距离松手关闭或回弹\n3. 其他改进"
 }
