@@ -2,7 +2,7 @@
   "versionCode": 6,
   "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v2.4.apk",
-  "size": 1528429,
-  "sha256": "c2ad9828b0dff11168c9876e33dbc34552cb6416d166a1cd25268a0cf56c3fd9",
+  "size": 1528433,
+  "sha256": "f0016190d2598fd2f667e7347f04a0a11e5e6431a7f9a0375ef2b18d54281433",
   "changelog": "1. 顶部标题与版本号改为底部对齐\n2. 其他改进"
 }
