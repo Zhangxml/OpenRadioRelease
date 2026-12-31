@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "3.0",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.0.apk",
-  "size": 1531965,
-  "sha256": "b8b19aa124c87e759b1dcb6c161c98bb598565ceb523198f49773a55eb758c3b",
-  "changelog": "1. 修复启动自动检查进行中点击“云电台”不弹更新窗的问题\n2. 控制栏图标统一为 Material Symbols 描边风格\n3. 其他改进"
+  "versionCode": 13,
+  "versionName": "3.1",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.1.apk",
+  "size": 1532437,
+  "sha256": "dfbe619bfdec8429733052610f04a21895b49cad385b81166d01874ceb0ef649",
+  "changelog": "1. 新增 4 个官方故事/文艺广播电台：北京文艺广播、江苏故事广播、河北经济广播、河北文艺广播\n2. 其他改进"
 }
