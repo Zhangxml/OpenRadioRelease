@@ -1,0 +1,8 @@
+{
+  "versionCode": 4,
+  "versionName": "2.2",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v2.2.apk",
+  "size": 1528321,
+  "sha256": "ff7f6500d9b78067c9e3bb3e3b498b3c97748d7d0be048a4917391894f426734",
+  "changelog": "1. 新增应用内检查更新与安装\n2. 支持自动下载、SHA-256 校验与系统安装器覆盖安装\n3. 修复若干问题，提升稳定性"
+}
