@@ -1,8 +1,8 @@
 {
-  "versionCode": 16,
-  "versionName": "3.4",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.4.apk",
-  "size": 1534009,
-  "sha256": "f7eb222a1d7bebd2f39eb03106cbb7f8d494e588adde7b45678b913ea1deea36",
-  "changelog": "1. 电台列表面板最大高度为屏幕 4/5，超出可滑动\n2. 列表下滑先滚回顶部，再次完整下滑时面板跟随手指，按速度/距离松手关闭或回弹\n3. 其他改进"
+  "versionCode": 17,
+  "versionName": "3.5",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.5.apk",
+  "size": 1536805,
+  "sha256": "7a3816a236a1e3b5b3ca9fffcad760bbccfe4b51571dde29ac45fc9ec0158b83",
+  "changelog": "1. 电台目录改为远端 stations.json 可配置，本地缓存 + 版本比对更新\n2. 远端移除当前电台时默认切到第一个\n3. 其他改进"
 }
