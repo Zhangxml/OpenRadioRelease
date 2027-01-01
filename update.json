@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "3.5",
-  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.5.apk",
-  "size": 1536805,
-  "sha256": "7a3816a236a1e3b5b3ca9fffcad760bbccfe4b51571dde29ac45fc9ec0158b83",
-  "changelog": "1. 电台目录改为远端 stations.json 可配置，本地缓存 + 版本比对更新\n2. 远端移除当前电台时默认切到第一个\n3. 其他改进"
+  "versionCode": 18,
+  "versionName": "3.6",
+  "apkUrl": "https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/OpenRadio-v3.6.apk",
+  "size": 1540957,
+  "sha256": "f20e48e77017895c65c99a667530125b2a4bf838f1afac1235d398cde2fab31b",
+  "changelog": "1. 重构解耦：Activity/弹窗/业务分离，引入 StationStore 与 UpdateCoordinator\n2. 其他改进"
 }
