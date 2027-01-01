@@ -3,6 +3,7 @@
 云电台（OpenRadio）APK 分发与更新接口仓库。
 
 - 应用源码仓库：https://github.com/Zhangxml/OpenRadio
+- 远端电台目录：`https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/stations.json`（含 `version` 与 `stations`，App 每次启动请求，版本号不同才覆盖本地缓存）
 - 应用内更新检查地址（raw 静态文件，不经过 GitHub API，也不依赖 release-assets 域名）：
   `https://raw.githubusercontent.com/Zhangxml/OpenRadioRelease/main/update.json`
 - APK 下载地址示例：

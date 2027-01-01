@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "stations": [
+    {
+      "id": "cnr3-music-radio",
+      "name": "音乐之声",
+      "meta": "中央广播电视总台 · CNR-3",
+      "subtitle": "中央广播电视总台 · CNR-3 · FM 90.0",
+      "extra": "FM 90.0 · 音乐广播",
+      "shortMeta": "CNR-3 · FM 90.0",
+      "streamUrls": [
+        "https://satellitepull.cnr.cn/live/wxyyzs/playlist.m3u8",
+        "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8"
+      ],
+      "coverColors": [
+        "#4F8CFF",
+        "#9B6CFF",
+        "#FF6EA8"
+      ]
+    },
+    {
+      "id": "cnr4-classic-music",
+      "name": "经典音乐广播",
+      "meta": "中央广播电视总台 · CNR-4",
+      "subtitle": "中央广播电视总台 · CNR-4 · FM 101.8",
+      "extra": "FM 101.8 · 古典音乐",
+      "shortMeta": "CNR-4 · FM 101.8",
+      "streamUrls": [
+        "https://satellitepull.cnr.cn/live/wxdszs/playlist.m3u8",
+        "https://ngcdn001.cnr.cn/live/dszs/index.m3u8"
+      ],
+      "coverColors": [
+        "#2F6BFF",
+        "#7B5CFF",
+        "#E8B86D"
+      ]
+    },
+    {
+      "id": "cnr-wenyi-radio",
+      "name": "文艺之声",
+      "meta": "中央广播电视总台 · 文艺之声",
+      "subtitle": "中央广播电视总台 · 文艺之声 · FM 106.6",
+      "extra": "FM 106.6 · 文艺广播",
+      "shortMeta": "文艺之声 · FM 106.6",
+      "streamUrls": [
+        "https://satellitepull.cnr.cn/live/wxwyzs/playlist.m3u8",
+        "https://ngcdn001.cnr.cn/live/wyzs/index.m3u8"
+      ],
+      "coverColors": [
+        "#2AA7A0",
+        "#5B7CFA",
+        "#E07AA8"
+      ]
+    },
+    {
+      "id": "beijing-music-radio",
+      "name": "北京音乐广播",
+      "meta": "北京广播电视台 · FM 97.4",
+      "subtitle": "北京广播电视台 · FM 97.4",
+      "extra": "官方直播源 · 北京广播网",
+      "shortMeta": "北京音乐广播 · FM 97.4",
+      "streamUrls": [
+        "https://brtv-radiolive.rbc.cn/alive/fm974.m3u8"
+      ],
+      "coverColors": [
+        "#E05A6D",
+        "#F08A5D",
+        "#FFC56E"
+      ]
+    },
+    {
+      "id": "shandong-music-radio",
+      "name": "山东音乐广播",
+      "meta": "山东广播电视台 · 音乐广播",
+      "subtitle": "山东广播电视台 · 齐鲁网",
+      "extra": "官方直播源 · 齐鲁网",
+      "shortMeta": "山东音乐广播",
+      "streamUrls": [
+        "https://audiolive302.iqilu.com/sdradioYinyue/sdradio07/playlist.m3u8"
+      ],
+      "coverColors": [
+        "#1F8A70",
+        "#3DBE8B",
+        "#B8E986"
+      ]
+    },
+    {
+      "id": "hebei-music-radio",
+      "name": "河北音乐广播",
+      "meta": "河北广播电视台 · 音乐广播",
+      "subtitle": "河北广播电视台 · 河北网络广播电视台",
+      "extra": "官方直播源 · 河北网络广播电视台",
+      "shortMeta": "河北音乐广播",
+      "streamUrls": [
+        "https://radio.pull.hebtv.com/live/hebyy.m3u8"
+      ],
+      "coverColors": [
+        "#3B6FD4",
+        "#5AA9E6",
+        "#8FD3F4"
+      ]
+    },
+    {
+      "id": "henan-music-radio",
+      "name": "河南音乐广播",
+      "meta": "河南广播电视台 · 音乐广播",
+      "subtitle": "河南广播电视台 · 河南广播网",
+      "extra": "官方直播源 · 河南广播网",
+      "shortMeta": "河南音乐广播",
+      "streamUrls": [
+        "https://stream.hndt.com/live/yinyue/playlist.m3u8"
+      ],
+      "coverColors": [
+        "#C05C2E",
+        "#E08A3C",
+        "#F2C14E"
+      ]
+    },
+    {
+      "id": "yunnan-music-radio",
+      "name": "云南音乐广播",
+      "meta": "云南广播电视台 · 音乐广播",
+      "subtitle": "云南广播电视台 · 云广网",
+      "extra": "官方直播源 · 云广网",
+      "shortMeta": "云南音乐广播",
+      "streamUrls": [
+        "https://gbw.ynradio.cn/radio/yygb.stream/playlist.m3u8"
+      ],
+      "coverColors": [
+        "#6A4FB3",
+        "#9B6CFF",
+        "#63C7B2"
+      ]
+    },
+    {
+      "id": "beijing-arts-radio",
+      "name": "北京文艺广播",
+      "meta": "北京广播电视台 · FM 87.6",
+      "subtitle": "北京广播电视台 · 北京广播网",
+      "extra": "官方直播源 · 北京广播网",
+      "shortMeta": "北京文艺广播 · FM 87.6",
+      "streamUrls": [
+        "https://brtv-radiolive.rbc.cn/alive/fm876.m3u8"
+      ],
+      "coverColors": [
+        "#B06AB3",
+        "#D45D79",
+        "#FF9A8B"
+      ]
+    },
+    {
+      "id": "jiangsu-story-radio",
+      "name": "江苏故事广播",
+      "meta": "江苏省广播电视总台 · 故事广播",
+      "subtitle": "江苏省广播电视总台 · 江苏广播网",
+      "extra": "官方直播源 · 江苏广播网",
+      "shortMeta": "江苏故事广播",
+      "streamUrls": [
+        "https://lzlive.vojs.cn/rWjyus9/92/live.m3u8"
+      ],
+      "coverColors": [
+        "#2F7FBF",
+        "#4FA8D8",
+        "#8FD3E8"
+      ]
+    },
+    {
+      "id": "hebei-economy-radio",
+      "name": "河北经济广播",
+      "meta": "河北广播电视台 · 故事广播",
+      "subtitle": "河北广播电视台 · 河北网络广播电视台",
+      "extra": "官方直播源 · 河北网络广播电视台",
+      "shortMeta": "河北经济广播",
+      "streamUrls": [
+        "https://radio.pull.hebtv.com/live/hebjj.m3u8"
+      ],
+      "coverColors": [
+        "#8A6D3B",
+        "#C49A5A",
+        "#E8C98A"
+      ]
+    },
+    {
+      "id": "hebei-arts-radio",
+      "name": "河北文艺广播",
+      "meta": "河北广播电视台 · 文艺广播",
+      "subtitle": "河北广播电视台 · 文艺广播",
+      "extra": "官方直播源 · 央广卫星流",
+      "shortMeta": "河北文艺广播",
+      "streamUrls": [
+        "https://satellitepull.cnr.cn/live/wxhebwygb/playlist.m3u8"
+      ],
+      "coverColors": [
+        "#6B4FBB",
+        "#9B6CFF",
+        "#E07AA8"
+      ]
+    }
+  ]
+}
