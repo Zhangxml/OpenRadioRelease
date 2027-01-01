@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "stations": [
     {
       "id": "cnr3-music-radio",
@@ -114,22 +114,6 @@
         "#C05C2E",
         "#E08A3C",
         "#F2C14E"
-      ]
-    },
-    {
-      "id": "yunnan-music-radio",
-      "name": "云南音乐广播",
-      "meta": "云南广播电视台 · 音乐广播",
-      "subtitle": "云南广播电视台 · 云广网",
-      "extra": "官方直播源 · 云广网",
-      "shortMeta": "云南音乐广播",
-      "streamUrls": [
-        "https://gbw.ynradio.cn/radio/yygb.stream/playlist.m3u8"
-      ],
-      "coverColors": [
-        "#6A4FB3",
-        "#9B6CFF",
-        "#63C7B2"
       ]
     },
     {
